@@ -14,21 +14,29 @@
 
 ## 📸 Как это выглядит
 
-<p align="center">
-  <img width="420" alt="Ambilight Bridge: Android-приложение" src="https://github.com/user-attachments/assets/7f91b693-acba-4382-a58b-7868d2161344" />
-</p>
-<p align="center">
-  <img width="640" alt="Ambilight Bridge: работа подсветки" src="https://github.com/user-attachments/assets/0a31fbea-029a-449d-a372-b2a6a1d271a7" />
-</p>
-<p align="center">
-  <img width="420" alt="Ambilight Bridge: экран управления" src="https://github.com/user-attachments/assets/a1dc81e9-57cf-4529-907f-0036ff62e90a" />
-</p>
-<p align="center">
-  <img width="280" alt="Ambilight Bridge: мобильный интерфейс" src="https://github.com/user-attachments/assets/035d9c43-5cc0-4800-8298-ec38db280dea" />
-</p>
-<p align="center">
-  <img width="640" alt="Ambilight Bridge: подсветка монитора" src="https://github.com/user-attachments/assets/3cf8656b-8b7a-41e9-89a8-4623468a679c" />
-</p>
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img width="245" alt="Светодиодная лента за монитором" src="https://github.com/user-attachments/assets/0a31fbea-029a-449d-a372-b2a6a1d271a7" />
+    </td>
+    <td align="center" valign="middle">
+      <img width="185" alt="Подсветка монитора с Ambilight Bridge" src="https://github.com/user-attachments/assets/7f91b693-acba-4382-a58b-7868d2161344" />
+    </td>
+  </tr>
+</table>
+<table>
+  <tr>
+    <td align="center" valign="middle">
+      <img width="185" alt="Экран аппаратного контроллера" src="https://github.com/user-attachments/assets/a1dc81e9-57cf-4529-907f-0036ff62e90a" />
+    </td>
+    <td align="center" valign="middle">
+      <img width="245" alt="Программа Ambilight Bridge для Windows" src="https://github.com/user-attachments/assets/3cf8656b-8b7a-41e9-89a8-4623468a679c" />
+    </td>
+    <td align="center" valign="middle">
+      <img width="112" alt="Мобильное приложение Ambilight Bridge" src="https://github.com/user-attachments/assets/035d9c43-5cc0-4800-8298-ec38db280dea" />
+    </td>
+  </tr>
+</table>
 
 ## 🚀 Как запустить
 
