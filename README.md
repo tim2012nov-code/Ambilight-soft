@@ -14,7 +14,7 @@
 
 ## 📸 Как это выглядит
 
-![Ambilight Bridge: приложение Android, экран контроллера и примеры работы подсветки](https://raw.githubusercontent.com/tim2012nov-code/Ambilight-soft/main/docs/images/ambilight-gallery.jpg)
+![Ambilight Bridge: приложение Android, экран контроллера и примеры работы подсветки](./docs/images/ambilight-gallery.jpg)
 
 ## 🚀 Как запустить
 
