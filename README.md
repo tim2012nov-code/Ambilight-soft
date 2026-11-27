@@ -14,11 +14,11 @@
 
 ## 📸 Как это выглядит
 
-<img width="738" height="1599" alt="0-02-05-61c04825b73cdd56417d72ba0867969e882ecbe0d4f8dce88a47d31f60cd965a_dc156f73965e44d8" src="https://github.com/user-attachments/assets/188761bf-504c-4eac-b80f-3ee159277cb5" />
-<img width="738" height="1599" alt="0-02-05-61c04825b73cdd56417d72ba0867969e882ecbe0d4f8dce88a47d31f60cd965a_dc156f73965e44d8" src="https://github.com/user-attachments/assets/f32e0e4c-98ae-4772-ab34-54a7bf2a0010" />
-<img width="1600" height="1200" alt="0-02-05-3a315d5bb64720219e52fe43616b2f445eb621cc28929651facb6ef05ede977e_47e413af8e075b8c" src="https://github.com/user-attachments/assets/5fb81000-27f4-4b55-8fe1-8dcc9284e93f" />
-<img width="1200" height="1600" alt="0-02-05-18b95e64f7780466a6a6a8c9a43b884f091c9d68afb90b02edaf81107eaf3f6d_e21733f571df7b30" src="https://github.com/user-attachments/assets/393f22c2-ba19-4344-a780-251789b4fb0b" />
-<img width="1200" height="1600" alt="0-02-05-4161a11cee58ecd2a206c219d40ca19233900cb8cba1fbd06f15e450f3078532_28f221eecaff1229" src="https://github.com/user-attachments/assets/dded7fb6-8aff-41ab-be9f-14cc27607834" />
+<img width="1200" height="1600" alt="0-02-05-4161a11cee58ecd2a206c219d40ca19233900cb8cba1fbd06f15e450f3078532_28f221eecaff1229" src="https://github.com/user-attachments/assets/7f91b693-acba-4382-a58b-7868d2161344" />
+<img width="1600" height="1200" alt="0-02-05-3a315d5bb64720219e52fe43616b2f445eb621cc28929651facb6ef05ede977e_47e413af8e075b8c" src="https://github.com/user-attachments/assets/0a31fbea-029a-449d-a372-b2a6a1d271a7" />
+<img width="1200" height="1600" alt="0-02-05-18b95e64f7780466a6a6a8c9a43b884f091c9d68afb90b02edaf81107eaf3f6d_e21733f571df7b30" src="https://github.com/user-attachments/assets/a1dc81e9-57cf-4529-907f-0036ff62e90a" />
+<img width="738" height="1599" alt="0-02-05-61c04825b73cdd56417d72ba0867969e882ecbe0d4f8dce88a47d31f60cd965a_dc156f73965e44d8" src="https://github.com/user-attachments/assets/035d9c43-5cc0-4800-8298-ec38db280dea" />
+<img width="960" height="820" alt="87461b1d-a1ab-4446-add1-48051b135abe" src="https://github.com/user-attachments/assets/3cf8656b-8b7a-41e9-89a8-4623468a679c" />
 
 
 ## 🚀 Как запустить
