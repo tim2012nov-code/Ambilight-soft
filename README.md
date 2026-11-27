@@ -17,10 +17,10 @@
 <table>
   <tr>
     <td align="center" valign="middle">
-      <img width="245" alt="Светодиодная лента за монитором" src="https://github.com/user-attachments/assets/0a31fbea-029a-449d-a372-b2a6a1d271a7" />
+      <img width="185" alt="Подсветка монитора с Ambilight Bridge" src="https://github.com/user-attachments/assets/7f91b693-acba-4382-a58b-7868d2161344" />
     </td>
     <td align="center" valign="middle">
-      <img width="185" alt="Подсветка монитора с Ambilight Bridge" src="https://github.com/user-attachments/assets/7f91b693-acba-4382-a58b-7868d2161344" />
+      <img width="245" alt="Светодиодная лента за монитором" src="https://github.com/user-attachments/assets/0a31fbea-029a-449d-a372-b2a6a1d271a7" />
     </td>
   </tr>
 </table>
